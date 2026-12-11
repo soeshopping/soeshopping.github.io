@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "shop": "SOE Shopping",
   "products": [
+    {
+      "id": "ensuregold",
+      "name": "Ensure Gold AdvancePro",
+      "size": "2,220g အထုပ်",
+      "category": "health",
+      "categoryLabel": "ကျန်းမာရေး · အာဟာရဖြည့်စွက်စာ",
+      "short": "Abbott ရဲ့ Ensure Gold AdvancePro အထုပ်ကြီး 2,220g (၃၆ ခွက်) — HMB + YBG ပါဝင်ပြီး ကြွက်သားနဲ့ ကိုယ်ခံအားအတွက်။",
+      "details": "Abbott ရဲ့ Ensure Gold AdvancePro — ဖော်မြူလာအသစ်နဲ့ အာဟာရဖြည့်စွက်စာ နို့မှုန့်ပါ။ အထုပ်ကြီး အတန်ဆုံး Pack ဖြစ်ပြီး၊ ပုံတွေထဲမှာ ဘူးပုံပါပေမယ့် တကယ်ရမှာက အထုပ် (Refill Bag) 2,220g ပါ။ အထဲမှာ 370g အထုပ်သေး ၆ ထုပ် ပါပြီး၊ စုစုပေါင်း ၃၆ ခွက် ဖျော်သောက်နိုင်ပါတယ်။ အရသာက ဗနီလာပါ။\n\nအဓိက ပါဝင်ပစ္စည်းများ — HMB (ကြွက်သား တည်ဆောက်ဖို့နဲ့ ထိန်းသိမ်းဖို့)၊ YBG / Yeast Beta Glucan (ကိုယ်ခံအား ကောင်းစေဖို့)၊ ဗီတာမင်နဲ့ သတ္တုဓာတ် ၂၈ မျိုး၊ ကယ်လ်ဆီယမ် + ဗီတာမင် D (အရိုး သန်မာဖို့)၊ Omega 3, 6, 9 နဲ့ FOS အမျှင်ဓာတ် ပါဝင်ပါတယ်။\n\nအကျိုးကျေးဇူးများ — ကြွက်သား သန်မာဖို့နဲ့ ကိုယ်ခံအား ကောင်းဖို့ တစ်ခွက်တည်းမှာ အာဟာရ ပြည့်ပြည့်စုံစုံ ရစေပါတယ်။\n\nအသုံးပြုနည်း — ဇွန်း ၆ ဇွန်းကို ရေ 185ml နဲ့ ဖျော်ပြီး၊ တစ်နေ့ ၂ ခွက် သောက်ဖို့ အကြံပြုထားပါတယ်။\n\nဘယ်သူတွေအတွက် သင့်တော်လဲ — မိဘတွေ၊ အသက်ကြီးသူတွေ၊ အားနည်းသူတွေအတွက် အထူးသင့်တော်ပါတယ်။\n\nထိုင်းနိုင်ငံကနေ Pre-Order မှာယူနိုင်ပါတယ်။",
+      "badge": "Pre-Order",
+      "photos": [
+        "photos/ensure-1.jpg",
+        "photos/ensure-2.jpg",
+        "photos/ensure-3.jpg",
+        "photos/ensure-4.jpg",
+        "photos/ensure-5.jpg",
+        "photos/ensure-6.jpg",
+        "photos/ensure-7.jpg",
+        "photos/ensure-8.jpg",
+        "photos/ensure-9.jpg",
+        "photos/ensure-10.jpg"
+      ]
+    },
     {
       "id": "eucerin",
       "name": "Eucerin Spotless Brightening Booster Serum",
