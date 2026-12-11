@@ -1,7 +1,20 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "shop": "SOE Shopping",
   "products": [
+    {
+      "id": "test-post",
+      "name": "TEST — စမ်းသပ်ပိုစ့် (ရောင်းရန်မဟုတ်)",
+      "size": "",
+      "category": "beauty",
+      "categoryLabel": "စမ်းသပ် · TEST",
+      "short": "App စမ်းသပ်ရန် ပိုစ့်အသစ် — ဒါကို မြင်ရင် ပိုစ့်အသစ် အလိုလို ပေါ်တယ် ဆိုတာ အတည်ပြုပြီးပြီ။",
+      "details": "ဒါက စမ်းသပ်ပိုစ့်ပါ။ ရောင်းရန်မဟုတ်ပါ။ App မှာ ပိုစ့်အသစ် အလိုလို ပေါ်မပေါ် စမ်းကြည့်နေတာပါ။ စမ်းပြီးတာနဲ့ ဖျက်ပါမယ်။",
+      "badge": "TEST",
+      "photos": [
+        "photos/ciora-1.jpg"
+      ]
+    },
     {
       "id": "eucerin",
       "name": "Eucerin Spotless Brightening Booster Serum",
